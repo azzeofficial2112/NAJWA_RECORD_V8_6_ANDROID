@@ -1,0 +1,8 @@
+{
+  "name": "Najwa Record",
+  "description": "Aplikasi Manajemen Produksi Studio, Order Shooting, Kas Bon, Buku Besar 32 Kru, Laba Rugi 3 Divisi, dan Sinkronisasi 2-Database (Server Lokal LAN + Google Spreadsheet V10).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

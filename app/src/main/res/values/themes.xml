@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.NajwaRecord" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#080B12</item>
+    </style>
+</resources>
